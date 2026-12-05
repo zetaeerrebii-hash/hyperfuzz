@@ -1,0 +1,39 @@
+S={
+1:("board-formed concrete with pores and rusty rebar, folded zinc-lead sheet wing, brick edges, rusted IPE beam, terracotta and glass-block cubes","heathland at dawn","floating cubes cast real shadows"),
+2:("each element a different material side by side: Cor-ten, travertine, black basalt, charred timber, galvanised steel, red brick, riveted rusted lattice tower","gravel river plain in an Alpine valley","the rock on top is a real mountain piece with a dwarf pine, floating"),
+3:("stacked layers: split limestone, red brick, weathered oak beams, rusted steel mesh, Carrara marble slabs, green-edged glass","pale stone quarry floor with puddles","one marble slab floats a hand above the others"),
+4:("sawn sandstone wall with crisp square windows, flame-cut steel plate bars, sawn granite slices","dry stone plateau","a cut slice hovers above the cut with stone dust in the air"),
+5:("white lime render grid bordered by patinated green copper frames, folded lead diagonals, slate reveals","windswept salt marsh with reeds","copper borders hover a few cm off the wall"),
+6:("board-formed concrete and wet basalt bands, tilted rusted Cor-ten blocks, zinc window reveals","sloping alpine meadow","the clouds are floating stone fragments"),
+7:("perforated rusted steel and terracotta breeze-block screens, rammed-earth wall, grey larch louvres","pine forest clearing","light shafts through the screens are solid and cast shadows"),
+8:("compressed towers of blue engineering brick and compacted concrete, crumpled galvanised sheet between them","valley floor between dark hills","joints bulge as if squeezed by an invisible press"),
+9:("grey brick facade, rotated grid of riveted rusted steel I-beams with granite and dark glass panels","flat river delta with shallow water","the rotated grid balances on one corner, frozen mid-turn"),
+10:("crenellated wall of yellow porous tuff, X-bracing of old railway sleepers with iron straps","volcanic upland with black sand","some openings are sealed by square blocks of still water"),
+11:("white concrete cross frame, translated copies in riveted aluminium and board-formed concrete, frosted glass","wet reflective tidal flat","the copies leave fresh drag marks in the sand"),
+12:("hierarchy of materials: polished travertine main block, brick secondary parts, concrete block and corrugated sheet minor parts, gilded bronze folded top","terraced olive hillside","the gilded top reflects a sun that is not in the sky"),
+13:("grid wall of marble chips and cracked plaster, triangular shards of slate, glass and splintered wood","dry riverbed","the shards already in Image 1 hang frozen mid-explosion with dust suspended"),
+14:("grid of hardwood beams with painted metre marks, steel tape bands, fair-faced concrete columns, brass survey studs","survey field with stakes and string lines","every metre mark lines up perfectly with the horizon"),
+15:("white rendered grid facade, welded steel box beams and timber gangways lashed with rope","edge of a tall beech forest","the connecting beams sag slightly like ropes under tension"),
+16:("two identical grey brick towers, two mirror-image granite boulders between them","still lake shore with reeds","towers and boulders are perfect twins down to every stain"),
+17:("rusted steel channel perimeter frame, slender limestone fins and tall columns, galvanised diagonal bar","fenced field on a dry plain","inside the frame the field is snowy, outside it is summer"),
+18:("sparse elements: thin steel frames, lichen-covered concrete cubes, glass-block panel, stone slabs","open moorland with junipers","the elements cast sharp shadows despite the overcast light"),
+19:("smoked oak frame, perforated rusted plate tower, overturned concrete slabs showing roots and pipes underneath","dark ploughed field","overturned slabs carry clods of grass facing the sky"),
+20:("concrete shelving grid, each cell filled with a different material: bricks, logs, slate, bottles, cork, tiles, river stones, copper","botanical garden lawn","every cell has a small engraved brass label"),
+21:("nested frames of curved laminated timber and rolled steel bands, polished concrete spiral, woven willow and rope inside","birch wood in winter light","the woven willow inside is still alive, sprouting fresh green shoots"),
+22:("crossing grids in courses of rammed earth, slate, oak and limestone, terracotta cubes between layers","sedimentary cliff with grassy ledges","the structure merges into the real rock strata behind"),
+23:("repeated precast concrete bays each holding the same folded black steel figure, identical square windows","flat farmland with a straight row of poplars","poplars and clouds repeat the rhythm of the bays"),
+24:("one isolated black brick prism, alabaster and frosted glass planes, thin steel posts","vast empty salt flat","a perfect circle of bare ground around the isolated prism"),
+25:("charred timber wall with a grid of white plastered square openings, one opening lined in polished brass","dark conifer forest at dusk","that single opening glows with real light from inside"),
+26:("white plastered wall with square openings, weathered steel and timber beams touching at single polished points","rocky shore with smooth boulders","beams balance on a single point of contact"),
+27:("checkerboard of white limestone and black basalt cubes, recesses alternating with projections","mountain pass with snow and dark rock","each cube is lit from a different side"),
+28:("crowded mix of brick, steel frames, timber slats, concrete blocks, tiles, pipes, ladders and grilles","dense overgrown thicket","the clouds mimic the crowded shapes below"),
+29:("white concrete volume with openings lined in mirror-polished steel, rusted diagonal bar","calm reflecting lake","the reflection shows the building the right way up"),
+30:("reinforced concrete frame with beams broken mid-span, bent rusty rebar, interrupted brick infill","overgrown disused rail yard","grass grows only inside the gaps of the broken beams"),
+}
+VW={'P0_disegno':('flat frontal elevation, long telephoto','400mm'),'P0b_frontale_prospettiva':('frontal perspective, level camera','35mm'),
+'P1_frontale_basso':('low front-oblique two-point perspective, verticals vertical','24mm shift'),'P2_retro_basso':('low rear two-point perspective, verticals vertical','24mm shift'),
+'P3_laterale_basso':('low side two-point perspective, verticals vertical','24mm shift'),'A2_assonometria_closeup':('high oblique close-up, almost flat telephoto','600mm')}
+def sp(n,v):
+  m,s,z=S[n]; w,l=VW[v]
+  return (f"Retexture Image 1 ({w}) into a real photograph. Keep every element, fragment, angle, count and the exact camera and framing identical; add, remove or simplify nothing; white space becomes sky and landscape. "
+          f"Materials, real with micro-detail: {m}; moss, rust streaks, stains. Setting: {s}; {z} (no extra objects beyond Image 1). Even homogeneous haze, no fog walls. Ultra-sharp 150MP medium-format photo, {l} lens, overcast, no people, no text.")
