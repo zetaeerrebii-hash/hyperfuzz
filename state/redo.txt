@@ -8,3 +8,4 @@
 17 P3_laterale_basso
 18 A2_assonometria_closeup
 19 A2_assonometria_closeup
+21 P3_laterale_basso
