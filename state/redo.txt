@@ -4,3 +4,5 @@
 13 P1_frontale_basso
 13 P2_retro_basso
 13 P3_laterale_basso
+17 P2_retro_basso
+17 P3_laterale_basso
