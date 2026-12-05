@@ -23,7 +23,7 @@ S={
 22:("crossing grids in courses of rammed earth, slate, oak and limestone, terracotta courses","sedimentary cliff with grassy ledges","its layers continue exactly the rock strata of the cliff behind"),
 23:("repeated precast concrete bays, folded black steel elements, identical square windows","flat farmland with a straight row of poplars","poplars and clouds repeat the rhythm of the bays"),
 24:("one isolated black brick prism, alabaster and frosted glass planes, thin steel posts","vast empty salt flat","a perfect circle of bare ground around the isolated prism"),
-25:("charred timber wall with a grid of white plastered square openings, one opening lined in polished brass","dark conifer forest at dusk","that single opening glows with real light from inside"),
+25:("charred timber wall with a grid of white plastered square openings, one opening lined in polished brass","dark conifer forest","that single opening glows with real light from inside"),
 26:("white plastered wall with square openings, weathered steel and timber beams touching at single polished points","rocky shore with smooth boulders","beams balance on a single point of contact"),
 27:("checkerboard of white limestone and black basalt cubes, recesses alternating with projections","mountain pass with snow and dark rock","each cube is lit from a different side"),
 28:("crowded mix of brick, steel frames, timber slats, concrete blocks, tiles, pipes, ladders and grilles","dense overgrown thicket","the clouds mimic the crowded shapes below"),
